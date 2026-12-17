@@ -1,0 +1,137 @@
+{
+  "id": "agendabela",
+  "nome": "AgendaBela",
+  "modo": "zero",
+  "blocos": {
+    "segmentos": [
+      {
+        "texto": "Donos de salões de beleza de bairro, com poucas profissionais, que hoje marcam horário por telefone ou WhatsApp",
+        "tipo": "hipotese"
+      }
+    ],
+    "proposta": [
+      {
+        "texto": "Agenda organizada sem trocar mensagens o dia inteiro",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Lembrete automático para a cliente não esquecer o horário",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Um link de agendamento para pôr no Instagram",
+        "tipo": "hipotese"
+      }
+    ],
+    "canais": [
+      {
+        "texto": "Visita aos salões do bairro",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Perfil no Instagram",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Site comercial com demonstração",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "O próprio app, no navegador",
+        "tipo": "hipotese"
+      }
+    ],
+    "relacionamento": [
+      {
+        "texto": "Configuração feita junto com o salão no começo",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Depois, self-service, com suporte pelo WhatsApp",
+        "tipo": "hipotese"
+      }
+    ],
+    "receitas": [
+      {
+        "texto": "Assinatura mensal por salão, no cartão ou no PIX",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "O valor sai das conversas com os salões",
+        "tipo": "hipotese"
+      }
+    ],
+    "recursos": [
+      {
+        "texto": "O app e o código dele",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "O domínio e o site",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "A lista de salões atendidos",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "O tempo de quem dá o suporte",
+        "tipo": "hipotese"
+      }
+    ],
+    "atividades": [
+      {
+        "texto": "Manter o app no ar",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Conquistar salões novos",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Dar suporte",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Melhorar o produto com o retorno de quem usa",
+        "tipo": "hipotese"
+      }
+    ],
+    "parcerias": [
+      {
+        "texto": "Serviço de hospedagem",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Meio de pagamento",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "A ferramenta de IA usada para programar",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Distribuidoras de produtos de beleza que já visitam os salões",
+        "tipo": "hipotese"
+      }
+    ],
+    "custos": [
+      {
+        "texto": "Hospedagem",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Assinatura das ferramentas de IA",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Taxas do meio de pagamento",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Anúncios e as horas de suporte",
+        "tipo": "hipotese"
+      }
+    ]
+  }
+}

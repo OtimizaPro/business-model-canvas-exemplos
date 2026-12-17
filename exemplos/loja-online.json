@@ -1,0 +1,109 @@
+{
+  "id": "loja-online",
+  "nome": "Pavio Calmo",
+  "modo": "zero",
+  "blocos": {
+    "segmentos": [
+      {
+        "texto": "Amigos e conhecidos que já compram pelo Instagram",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Pessoas que procuram presente feito à mão para datas especiais",
+        "tipo": "hipotese"
+      }
+    ],
+    "proposta": [
+      {
+        "texto": "Velas aromáticas feitas à mão, com embalagem de presente",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Personalização com o nome ou uma frase para quem vai receber",
+        "tipo": "hipotese"
+      }
+    ],
+    "canais": [
+      {
+        "texto": "Perfil no Instagram, onde as velas já aparecem",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Loja online própria, com catálogo e pagamento no site",
+        "tipo": "hipotese"
+      }
+    ],
+    "relacionamento": [
+      {
+        "texto": "Conversa pelo WhatsApp antes da compra",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Mensagem nas datas de presente para quem já comprou",
+        "tipo": "hipotese"
+      }
+    ],
+    "receitas": [
+      {
+        "texto": "Venda avulsa de velas no site, no cartão ou no PIX",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Kits para datas comemorativas e encomendas para eventos",
+        "tipo": "hipotese"
+      }
+    ],
+    "recursos": [
+      {
+        "texto": "As receitas das velas e o conhecimento de quem faz",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Material de produção: cera, essências, pavios e embalagens",
+        "tipo": "fato"
+      },
+      {
+        "texto": "O site da loja e boas fotos dos produtos",
+        "tipo": "hipotese"
+      }
+    ],
+    "atividades": [
+      {
+        "texto": "Produzir as velas com a mesma qualidade em cada lote",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Embalar e despachar os pedidos da loja online",
+        "tipo": "hipotese"
+      }
+    ],
+    "parcerias": [
+      {
+        "texto": "Fornecedores de cera, essências e embalagens",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Plataforma de loja virtual e meio de pagamento",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Correios ou transportadora para as entregas",
+        "tipo": "hipotese"
+      }
+    ],
+    "custos": [
+      {
+        "texto": "Material de cada vela e da embalagem",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Mensalidade da plataforma da loja e taxas do pagamento",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Frete e anúncios",
+        "tipo": "hipotese"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "salao",
+  "nome": "Salão Vila Clara",
+  "modo": "atual",
+  "blocos": {
+    "segmentos": [
+      {
+        "texto": "Mulheres do bairro que cortam, pintam ou fazem escova com frequência",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Moradoras dos prédios novos da região, que ainda não conhecem o salão",
+        "tipo": "hipotese"
+      }
+    ],
+    "proposta": [
+      {
+        "texto": "Atendimento perto de casa, com profissionais que já conhecem o cabelo de cada cliente",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Pacote mensal de escova, com dia e horário fixos",
+        "tipo": "hipotese"
+      }
+    ],
+    "canais": [
+      {
+        "texto": "Indicação de clientes e a fachada na rua",
+        "tipo": "fato"
+      },
+      {
+        "texto": "WhatsApp e telefone para marcar horário",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Perfil da Empresa no Google e link de agendamento no Instagram",
+        "tipo": "hipotese"
+      }
+    ],
+    "relacionamento": [
+      {
+        "texto": "Atendimento pessoal: a dona conhece as clientes pelo nome",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Lembrete do horário pelo WhatsApp na véspera, para reduzir faltas",
+        "tipo": "hipotese"
+      }
+    ],
+    "receitas": [
+      {
+        "texto": "Pagamento por serviço, no cartão, no PIX ou em dinheiro",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Venda dos produtos usados no salão",
+        "tipo": "hipotese"
+      },
+      {
+        "texto": "Pacote mensal de escova, pago no começo do mês",
+        "tipo": "hipotese"
+      }
+    ],
+    "recursos": [
+      {
+        "texto": "As profissionais e a carteira de clientes fiéis",
+        "tipo": "fato"
+      },
+      {
+        "texto": "O ponto no bairro, com cadeiras, lavatórios e equipamentos",
+        "tipo": "fato"
+      }
+    ],
+    "atividades": [
+      {
+        "texto": "Atender bem, cumprir o horário e confirmar a agenda",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Publicar no Instagram os trabalhos feitos, com autorização das clientes",
+        "tipo": "hipotese"
+      }
+    ],
+    "parcerias": [
+      {
+        "texto": "Distribuidora de produtos de beleza que abastece o salão",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Lojas do bairro que indicam clientes umas às outras",
+        "tipo": "hipotese"
+      }
+    ],
+    "custos": [
+      {
+        "texto": "Aluguel, luz, água e produtos usados no atendimento",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Pagamento das profissionais e taxas do cartão",
+        "tipo": "fato"
+      },
+      {
+        "texto": "Ferramenta de agendamento online, se for adotada",
+        "tipo": "hipotese"
+      }
+    ]
+  }
+}
